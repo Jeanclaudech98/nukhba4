@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Career offer</title>
+  <desc id="desc">Briefcase and offer letter illustration for recruitment outcomes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="80" y1="96" x2="424" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FBFB"/>
+      <stop offset="1" stop-color="#FFF7F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="112" cy="118" r="74" fill="#F77F00" opacity=".12"/>
+  <circle cx="404" cy="394" r="86" fill="#00A896" opacity=".12"/>
+  <rect x="132" y="184" width="248" height="156" rx="34" fill="#fff" stroke="#003049" stroke-opacity=".1" stroke-width="12"/>
+  <path d="M132 242h248" fill="none" stroke="#003049" stroke-opacity=".12" stroke-width="12"/>
+  <path d="M210 184v-24c0-25 21-46 46-46s46 21 46 46v24" fill="none" stroke="#003049" stroke-linecap="round" stroke-width="16"/>
+  <rect x="232" y="230" width="48" height="36" rx="12" fill="#00A896"/>
+  <path d="M208 292h96" fill="none" stroke="#003049" stroke-linecap="round" stroke-width="14"/>
+  <rect x="296" y="120" width="108" height="132" rx="22" fill="#E8F6F3" stroke="#00A896" stroke-opacity=".28" stroke-width="10"/>
+  <path d="M324 156h52M324 188h52M324 220h32" fill="none" stroke="#003049" stroke-linecap="round" stroke-width="12"/>
+  <path d="M338 101h24v38h-24z" fill="#F77F00"/>
+</svg>

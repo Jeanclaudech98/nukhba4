@@ -1,0 +1,1 @@
+import{g as o}from"./index-DjKJqAo0.js";function n(r){const t=r.querySelectorAll('[data-module-el="banner"]');o.from(t,{opacity:0,y:50,duration:1,scrollTrigger:{trigger:r,start:"top 80%"}})}export{n as ctaBanner};

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Career growth</title>
+  <desc id="desc">Ascending path with arrow and milestones representing career progression.</desc>
+  <defs>
+    <linearGradient id="bg" x1="92" y1="68" x2="420" y2="442" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F6FBFA"/>
+      <stop offset="1" stop-color="#F3F7FD"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="392" cy="122" r="76" fill="#00A896" opacity=".12"/>
+  <circle cx="118" cy="392" r="94" fill="#F77F00" opacity=".1"/>
+  <path d="M134 336c54-12 72-88 118-88 44 0 60 62 100 62 23 0 44-18 64-48" fill="none" stroke="#003049" stroke-linecap="round" stroke-width="20"/>
+  <path d="m386 236 30 10-12 29" fill="none" stroke="#003049" stroke-linecap="round" stroke-linejoin="round" stroke-width="18"/>
+  <circle cx="160" cy="330" r="18" fill="#fff" stroke="#00A896" stroke-width="12"/>
+  <circle cx="240" cy="278" r="18" fill="#fff" stroke="#00A896" stroke-width="12"/>
+  <circle cx="316" cy="297" r="18" fill="#fff" stroke="#00A896" stroke-width="12"/>
+  <rect x="152" y="146" width="76" height="18" rx="9" fill="#003049" opacity=".12"/>
+  <rect x="152" y="178" width="112" height="18" rx="9" fill="#003049" opacity=".12"/>
+  <path d="M302 148h74v74" fill="none" stroke="#F77F00" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/>
+  <path d="m304 220 72-72" fill="none" stroke="#F77F00" stroke-linecap="round" stroke-width="16"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Verified candidate</title>
+  <desc id="desc">Profile card with a shield and check mark representing trusted introductions.</desc>
+  <defs>
+    <linearGradient id="bg" x1="84" y1="84" x2="428" y2="428" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F7FBFB"/>
+      <stop offset="1" stop-color="#EFF7F5"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="396" cy="118" r="82" fill="#F77F00" opacity=".12"/>
+  <circle cx="122" cy="386" r="100" fill="#00A896" opacity=".1"/>
+  <rect x="128" y="110" width="256" height="292" rx="34" fill="#fff" stroke="#003049" stroke-opacity=".08" stroke-width="12"/>
+  <circle cx="256" cy="190" r="44" fill="#00A896" opacity=".18"/>
+  <circle cx="256" cy="190" r="40" fill="none" stroke="#003049" stroke-width="16"/>
+  <path d="M192 292c18-34 52-54 64-54s46 20 64 54" fill="none" stroke="#003049" stroke-linecap="round" stroke-width="18"/>
+  <path d="M176 336h102" fill="none" stroke="#003049" stroke-linecap="round" stroke-opacity=".2" stroke-width="14"/>
+  <path d="M176 366h74" fill="none" stroke="#003049" stroke-linecap="round" stroke-opacity=".2" stroke-width="14"/>
+  <path d="M334 248c-27 0-48 22-48 48 0 58 48 90 48 90s48-32 48-90c0-26-21-48-48-48Z" fill="#00A896"/>
+  <path d="m314 298 18 18 30-35" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="14"/>
+</svg>

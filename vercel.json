@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/wp-content/(.*)",
+      "destination": "/assets/finura.co.uk/wp-content/$1"
+    }
+  ]
+}

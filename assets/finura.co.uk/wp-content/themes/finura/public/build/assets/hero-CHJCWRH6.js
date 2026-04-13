@@ -1,0 +1,1 @@
+import{g as e}from"./index-DjKJqAo0.js";import{S as t}from"./ScrollTrigger-DZdR0iV_.js";function a(r){e.registerPlugin(t),r.querySelector('[data-module-el="hero-inner"]')&&t.create({trigger:r,start:"top top",end:"bottom top",pin:!0,pinSpacing:!1,anticipatePin:1})}export{a as hero};

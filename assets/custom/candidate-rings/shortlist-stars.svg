@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Shortlisted candidates</title>
+  <desc id="desc">Grid of selected profiles with highlighted stars.</desc>
+  <defs>
+    <linearGradient id="bg" x1="92" y1="84" x2="420" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FBFB"/>
+      <stop offset="1" stop-color="#FFF7EF"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="104" cy="120" r="68" fill="#00A896" opacity=".12"/>
+  <circle cx="404" cy="382" r="84" fill="#F77F00" opacity=".14"/>
+  <g fill="#fff" stroke="#003049" stroke-opacity=".1" stroke-width="10">
+    <rect x="116" y="138" width="100" height="108" rx="28"/>
+    <rect x="206" y="132" width="100" height="116" rx="28"/>
+    <rect x="296" y="146" width="100" height="104" rx="28"/>
+    <rect x="150" y="266" width="100" height="104" rx="28"/>
+    <rect x="262" y="258" width="100" height="114" rx="28"/>
+  </g>
+  <g fill="none" stroke="#003049" stroke-linecap="round" stroke-width="12">
+    <circle cx="166" cy="182" r="18"/>
+    <path d="M139 226c8-18 24-28 43-28s35 10 43 28"/>
+    <circle cx="256" cy="180" r="18"/>
+    <path d="M229 224c8-18 24-28 43-28s35 10 43 28"/>
+    <circle cx="346" cy="184" r="18"/>
+    <path d="M319 228c8-18 24-28 43-28s35 10 43 28"/>
+    <circle cx="200" cy="308" r="18"/>
+    <path d="M173 352c8-18 24-28 43-28s35 10 43 28"/>
+    <circle cx="312" cy="306" r="18"/>
+    <path d="M285 350c8-18 24-28 43-28s35 10 43 28"/>
+  </g>
+  <path d="m256 92 12 24 26 4-19 18 5 26-24-13-24 13 5-26-19-18 26-4 12-24Z" fill="#F77F00"/>
+  <path d="m378 268 8 16 18 3-13 12 3 18-16-8-16 8 3-18-13-12 18-3 8-16Z" fill="#00A896"/>
+</svg>

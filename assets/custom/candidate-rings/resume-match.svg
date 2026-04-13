@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Resume review</title>
+  <desc id="desc">Document and checkmark illustration for candidate screening.</desc>
+  <defs>
+    <linearGradient id="bg" x1="64" y1="96" x2="448" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FAFD"/>
+      <stop offset="1" stop-color="#EEF5F8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="118" cy="128" r="76" fill="#00A896" opacity=".12"/>
+  <circle cx="398" cy="388" r="92" fill="#F77F00" opacity=".12"/>
+  <rect x="142" y="96" width="228" height="300" rx="34" fill="#fff" stroke="#003049" stroke-opacity=".08" stroke-width="12"/>
+  <rect x="190" y="142" width="86" height="18" rx="9" fill="#003049" opacity=".18"/>
+  <circle cx="208" cy="214" r="28" fill="#00A896" opacity=".18"/>
+  <circle cx="208" cy="214" r="24" fill="none" stroke="#003049" stroke-width="14"/>
+  <path d="M176 300h160M176 340h118M176 380h84" fill="none" stroke="#003049" stroke-linecap="round" stroke-width="14"/>
+  <circle cx="336" cy="320" r="44" fill="#fff" stroke="#00A896" stroke-width="16"/>
+  <path d="M318 321l14 14 26-31" fill="none" stroke="#00A896" stroke-linecap="round" stroke-linejoin="round" stroke-width="14"/>
+  <circle cx="344" cy="132" r="10" fill="#F77F00"/>
+</svg>
